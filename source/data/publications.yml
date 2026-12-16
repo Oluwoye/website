@@ -51,7 +51,13 @@ publications:
   - Tim Barz-Cech
   - Willy Scheibel
   - Jürgen Döllner
-  published: 'Springer SN Computer Science (SNCS, in press)'
+  published: 'Extended Paper of KDIR 2023; was recommended for Springer SN Computer Science (SNCS)'
+  downloads:
+    - href: https://doi.org/10.48550/arXiv.2612.18497
+      desc: DOI
+    - href: https://arxiv.org/abs/2612.18497
+      desc: Record
+  
   abstract: 'Counterfactual explanations are widely used to explain black-box models, with some approaches generating counterfactuals as a set of edits between two images. However, such explanations often do not guarantee coherence between the edits. We expand on an existing counterfactual creation approach by using semantic parts metadata that contains the locations of keypoints in the image. Using this metadata, we encourage counterfactuals that edit a given semantic part with other instances of that part. In a series of computational experiments on the CUB-200-2011 dataset, we determine that the proposed approach (1) decreases the number of edits by 0.1, (2) increases the keypoint accuracy of editing between two keypoints by at least 7.3 pp, and (3) increases the keypoint accuracy of editing between the same keypoint by at least 17.7 pp. In order to evaluate the impact of the generated explanations on human perception, we perform a user study where participants are aided by the explanations in a task of distinguishing two classes. This user study found that the proposed approach performs worse than the existing one w.r.t. human perception, with a loss in accuracy of at least 6.7 pp and up to 31.3 pp. Based on the mismatch between the computational experiments and the user study results, we present a critical discussion on the choice of metrics as well as the design of the experiments.'
   thumbnail: 2026-sncs-counterfactuals-extended.webp
 
